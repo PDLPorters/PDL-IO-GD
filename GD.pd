@@ -13,7 +13,7 @@ use warnings;
 #use PDL;
 use vars qw( $VERSION );
 
-$VERSION = "2.103";
+$VERSION = "2.104";
 
 #####################################
 # Start the General Interface Docs: #
